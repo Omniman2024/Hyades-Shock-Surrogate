@@ -18,7 +18,7 @@ In the target high-energy-density physics experiment, a laser pulse hits a thin 
   * 89 training / 15 test split 
   * 200-tree `RandomForestRegressor` validated via Out-of-Bag (OOB) fraction of variance unexplained ($1 - R^2_{\text{OOB}}$)
   * Mean Absolute Error (MAE) :  $$\text{MAE} = \frac{1}{N}\sum_{i=1}^{N} \left\vert{}\hat{y}_i - y_i\right\vert{}$$
-  * Mean Absolute Percentage Error (MAPE):$$\qquad \text{MAPE} = \frac{100\%}{N}\sum_{i=1}^{N} \frac{\left\vert{}\hat{y}_i - y_i\right\vert{}}{\vert{}y_i\vert{}}$$
+  * Mean Absolute Percentage Error (MAPE):  $$\qquad \text{MAPE} = \frac{100\%}{N}\sum_{i=1}^{N} \frac{\left\vert{}\hat{y}_i - y_i\right\vert{}}{\vert{}y_i\vert{}}$$
 * **Sensitivity Analysis (Main Effects):** To isolate how a single input $x_j$ drives breakout time independently of the others, we sweep $x_j$ across its domain while averaging the surrogate's predictions over all 104 observed combinations of the remaining four variables.
 * **Inverse Calibration & Rejection Sampling**:
   * Fixed experimental conditions (`Laser Energy = 3820 J`, `Be Thickness = 20.16 µm`, and `Wall Opacity = 1.000` median)
