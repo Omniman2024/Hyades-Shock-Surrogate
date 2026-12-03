@@ -1,4 +1,5 @@
 data/**/*.csv
 data/**/*.xls
 results/**/*.pkl
+results/**/*.csv
 src/__pycache__/
