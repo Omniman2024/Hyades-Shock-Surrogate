@@ -119,7 +119,7 @@ hyades-shock-surrogate/
 
 ### 4. Inverse Calibration & Rejection Sampling (Fig. 3.12)
 
-*Calibration target: `Breakout Time = 0.39 ns` at `Laser Energy = 3820 J`, `Be Thickness = 20.16 µm`, `Wall Opacity = 1.000` (median), using test residual $\sigma = 0.01212\text{ ns}$ (Max Grid Score = 1.0000).*
+*Calibration target: `Breakout Time = 0.39 ns` at `Laser Energy = 3820 J`, `Be Thickness = 20.16 µm`, `Wall Opacity = 1.000` (median), using test residual* $\sigma = 0.01212\text{ ns}$ *(Max Grid Score = 1.0000).*
 
 | Rejection Sampling Summary (200 Accepted Pairs) | Mean | Std Dev | Min | Max |
 | :--- | :---: | :---: | :---: | :---: |
