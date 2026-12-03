@@ -1,0 +1,4 @@
+data/**/*.csv
+data/**/*.xls
+results/**/*.pkl
+src/__pycache__/
