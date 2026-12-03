@@ -1,5 +1,14 @@
-data/**/*.csv
-data/raw/**/*.xls
-results/**/*.pkl
-results/**/*.csv
-src/__pycache__/
+# Python & OS artifacts
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*:Zone.Identifier
+
+# Data files (keeps data/raw/.gitkeep and data/processed/.gitkeep)
+data/raw/*.xls
+data/processed/*.csv
+
+# Generated models & CSVs (keeps results/models/.gitkeep and results/plots/*.png)
+results/models/*.pkl
+results/*.csv
