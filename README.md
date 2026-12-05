@@ -32,6 +32,7 @@ Candidate parameter pairs for follow-up physics simulations are then drawn from 
 
 ## Repository Structure
 
+
 ```text
 hyades-shock-surrogate/
 ├── data/
